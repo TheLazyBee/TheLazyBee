@@ -87,6 +87,6 @@ I focus on writing clean code and delivering great user experiences. Every proje
 
 - 🌐 **Website** → [https://my-personal-portfolio-lake-two.vercel.app/](https://my-personal-portfolio-lake-two.vercel.app/)
 - 💼 **LinkedIn** → [linkedin.com/in/vahab-afsharian](https://www.linkedin.com/in/vahab-afsharian)
-- 🐱 **GitHub** → [github.com/viboverse](https://github.com/viboverse)
+- 🐱 **GitHub** → [github.com/TheLazyBee](https://github.com/TheLazyBee)
 - 📧 **Email** → vahab.afsharian94@gmail.com
 
